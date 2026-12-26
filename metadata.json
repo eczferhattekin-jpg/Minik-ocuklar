@@ -1,0 +1,6 @@
+{
+  "name": "Minik Kaşifler — Mihra & Meryem Hira",
+  "description": "4 yaşındaki Mihra ve 5 yaşındaki Meryem Hira için Türkçe harf, sayı, hece birleştirme, telaffuz kontrolü, İngilizce kelime kartları, Elifba, resim atölyesi, sesli masallar ve ebeveyn takip paneli içeren eğitici uygulama.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bgM" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0F766E"/>
+      <stop offset="100%" stop-color="#0A544E"/>
+    </linearGradient>
+    <linearGradient id="goldM" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FDE68A"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+  </defs>
+  <!-- Full-bleed background extending to edges for Android maskable cropping -->
+  <rect width="512" height="512" fill="url(#bgM)"/>
+  <!-- Centered content scaled inside 72% safe zone (14% padding all sides) -->
+  <g transform="translate(256 256) scale(0.72) translate(-256 -256)">
+    <circle cx="256" cy="240" r="168" fill="#FFFFFF" fill-opacity="0.09"/>
+    <path d="M294 114 A98 98 0 1 0 368 274 A78 78 0 1 1 294 114 Z" fill="url(#goldM)"/>
+    <polygon points="348,140 359,170 391,171 366,190 375,221 348,203 321,221 330,190 305,171 337,170" fill="#FDF0F2"/>
+    <path d="M128 320 Q192 292 256 322 Q320 292 384 320 L384 390 Q320 366 256 394 Q192 366 128 390 Z" fill="#FAF9F6"/>
+    <path d="M256 322 L256 394" stroke="#E5E1D8" stroke-width="5" stroke-linecap="round"/>
+    <path d="M222 318 L222 360 L236 348 L250 360 L250 322 Z" fill="#C94C5F"/>
+    <circle cx="152" cy="148" r="10" fill="#FDE68A"/>
+    <circle cx="122" cy="208" r="6" fill="#FDF0F2" opacity="0.85"/>
+    <circle cx="404" cy="264" r="8" fill="#FDE68A" opacity="0.9"/>
+  </g>
+</svg>
